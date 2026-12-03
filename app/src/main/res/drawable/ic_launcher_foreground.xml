@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open groove of a record. -->
+    <path
+        android:pathData="M65.8,32.7 A24,24 0,1 0,77.8 52.4"
+        android:strokeColor="#FFFDF0"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+    <!-- Note stem, flag and head. -->
+    <path
+        android:fillColor="#FFFDF0"
+        android:pathData="M53.6,39.4 C53.6,37.9 54.9,36.9 56.4,37.3 C60.8,38.6 65.8,42.1 67.7,46 C68.4,47.5 67.8,49.1 66.4,49.7 C65.3,50.2 64.3,49.7 63.4,48.9 C62.1,47.7 60.6,46.8 59.3,46.4 L59.3,62.7 C59.3,67.7 54.7,71.2 49.2,71.2 C44.1,71.2 40.6,68.8 40.6,65 C40.6,60.7 44.8,57.2 50.2,57.2 C51.5,57.2 52.6,57.4 53.6,57.8 Z" />
+    <path
+        android:fillColor="#E9FC8A"
+        android:pathData="M74.5,37.9 a3.5,3.5 0,1 0,0 7 a3.5,3.5 0,1 0,0 -7 Z" />
+</vector>
