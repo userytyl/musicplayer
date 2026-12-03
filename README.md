@@ -4,7 +4,7 @@
 
 ## 下载与安装
 
-[下载 musicplayer.apk（v1.0）](https://github.com/userytyl/musicplayer/raw/refs/heads/main/downloads/musicplayer.apk)
+[下载 musicplayer.apk（v1.0）](https://github.com/userytyl/musicplayer/releases/download/v1.0/musicplayer.apk)
 
 需要 Android 12（API 31）或更高版本。在手机上打开下载的 APK，按系统提示完成安装。
 
